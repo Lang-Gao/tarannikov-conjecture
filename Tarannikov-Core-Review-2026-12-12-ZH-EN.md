@@ -33,13 +33,13 @@ g(\xi)=\sum_{x\in G} A_x\chi_\xi(x).
 **定理 1（整数系数）。** 若 $`m=2^h`$，$`h\in\mathbb Z_{\ge0}`$，且所有 $`g(\xi)\in\{-m,m\}`$，则
 
 ```math
-\boxed{\quad\dim\langle S\rangle+|A_0|\le 2m-1.\quad} \tag{1}
+\boxed{\quad\dim\langle S\rangle+|A_0|\le 2m-1.\quad} \quad(1)
 ```
 
 **推论 2（带号单位谱）。** 允许环境维数变化，设 $`M_h`$ 为所有取值 $`0,\pm1`$、Walsh 幅恒为 $`2^h`$ 的数组的支撑最大仿射维数，记 $`L=\lim_{h\to\infty}M_h/2^h`$。则
 
 ```math
-\boxed{\quad M_h=2^{h+1}-2\quad(h\ge0),\qquad L=2.\quad} \tag{2}
+\boxed{\quad M_h=2^{h+1}-2\quad(h\ge0),\qquad L=2.\quad} \quad(2)
 ```
 
 的确，平移一个有支撑的点到零只使 Walsh 变换乘字符。此时 $`|A_0|=1`$，而非中心支撑的线性秩就是原仿射秩。定理 1 给出上界。反向从单点开始。设两份幅 $`m`$ 的带号单位谱各自支撑的仿射秩为 $`r`$，平移后分别包含零，放在独立的空间 $`G_0,G_1`$ 内。另取独立向量 $`u,v`$。第一份在 $`G_0`$ 及 $`G_0+u`$ 同号放两次，第二份在 $`v+G_1`$ 及 $`v+G_1+u`$ 异号放两次。依 $`\chi(u)`$ 的正负恰有一支加倍，故幅为 $`2m`$。支撑仿射秩为 $`2r+2`$。归纳即达上界，取极限得 $`L=2`$。
@@ -49,7 +49,7 @@ g(\xi)=\sum_{x\in G} A_x\chi_\xi(x).
 **定理 1 的归纳。** 以下设 $`h\ge1`$。只在 $`G=\langle S\rangle`$ 上工作，因其所有字符均可延拓。整体调号使 $`c=A_0\ge0`$，记 $`b=m-c`$。对 $`r=\dim G`$ 归纳。若 $`r=0`$，则 $`c=m\le2m-1`$。若 $`r>0`$，对每个 $`p\in S`$，写
 
 ```math
-\epsilon_p=\operatorname{sgn} A_p,\qquad \sigma_p=-\epsilon_p .
+\epsilon_p=\mathrm{sgn}\,A_p,\qquad \sigma_p=-\epsilon_p .
 ```
 
 在 $`\chi_\xi(p)=\epsilon_p`$ 上限制 $`g`$。这是 $`G/\langle p\rangle`$ 上一个整数数组的变换，仍取 $`\pm m`$。选定一条线性补空间后，每个陪集对应的系数为 $`A_x+\epsilon_p A_{x+p}`$，中心为 $`c+|A_p|`$。更换陪集代表不改变该系数是否为零。设
@@ -59,7 +59,7 @@ g(\xi)=\sum_{x\in G} A_x\chi_\xi(x).
  D_p &= \{\eta\in G^*: \eta(p)=0,\ \forall x\in G,\\
      &\qquad \eta(x)=1\ \Longrightarrow\ A_{x+p}=\sigma_p A_x\},\\
  d_p &= \dim D_p .
-\end{aligned}\tag{3}
+\end{aligned}\quad(3)
 ```
 
 这正是商空间中所有非零系数对应标签的零化子拉回到 $`G^*`$，因而是子空间。新秩为 $`r-1-d_p`$。若某个 $`d_p=0`$，归纳给
@@ -71,7 +71,7 @@ r-1+c+|A_p|\le2m-1.
 因为 $`|A_p|\ge1`$，即得 (1)。余下只需处理
 
 ```math
-\boxed{\quad d_p\ge1\quad\text{对每个 }p\in S.\quad} \tag{4}
+\boxed{\quad d_p\ge1\quad\text{对每个 }p\in S.\quad} \quad(4)
 ```
 
 这一步允许系数不等幅。没有假设一次限制后仍为单位谱。
@@ -82,7 +82,7 @@ r-1+c+|A_p|\le2m-1.
 
 ```math
 U_{p,\eta}x=x+\eta(x)p,\qquad
- A_{U_{p,\eta}x}=\sigma_p^{\eta(x)}A_x \tag{5}
+ A_{U_{p,\eta}x}=\sigma_p^{\eta(x)}A_x \quad(5)
 ```
 
 保持系数绝对值，并使符号只相差一个字符。一般地，若可逆线性变换 $`U`$ 满足 $`A_{Ux}=\chi_\alpha(x)A_x`$，则
@@ -130,7 +130,7 @@ $`\mathcal{M}_i`$ 消去 $`S\setminus C_i`$，因为没有单向出边。每个 
  |A_x|&=a_i\in\mathbb Z_{\ge1},\\
  A_{x+t}&=\rho_i(t) A_x
  \quad (x\in C_i,\ t\in T_i).
-\end{aligned}\tag{6}
+\end{aligned}\quad(6)
 ```
 
 绝对值相同来自连通性。为证其余结论，取同纤维的 $`p,p'=p+\delta`$，设 $`q`$ 为 $`p`$ 的双向邻点。因 $`D_q`$ 消去 $`\delta`$，见证 $`q\to p`$ 的同一个形式也见证 $`q\to p'`$。又因 $`q,p'`$ 同属双向边连通分量 $`C_i`$，沿双向路径有 $`d_q=d_{p'}`$。单向箭头会使 $`d`$ 严格下降，故必有 $`p'\to q`$。固定 $`p`$ 的相应剪切将 $`q`$ 送到 $`q+p`$，故 $`q+p`$ 仍在 $`C_i`$。$`D_{p'}`$ 内命中 $`q`$ 的形式消去 $`p`$，所以再沿 $`p'`$ 剪切，得到 $`q+\delta\in C_i`$，且
@@ -152,13 +152,13 @@ n_i=\dim(\langle C_i\rangle/T_i),\quad K_i=|\pi_i(C_i)|.
 下文保留 $`n_i`$，不假定它等于 $`\dim \mathcal{M}_i`$。由断言 A，$`G/W'`$ 由各 $`C_i`$ 的像张成，且相应投影的核包含 $`T_i`$。因此有
 
 ```math
-r\le\dim W'+\sum_i n_i. \tag{7}
+r\le\dim W'+\sum_i n_i. \quad(7)
 ```
 
 下证
 
 ```math
-K_i\ge n_i(n_i+1)/2. \tag{8}
+K_i\ge n_i(n_i+1)/2. \quad(8)
 ```
 
 在 $`\langle C_i\rangle/T_i`$ 中，记 $`C_i`$ 的像为 $`\Omega`$。由断言 B，有 $`|\Omega|=K_i`$。同一纤维两点具有相同的邻居，因为所有指向其中一个的形式也命中另一个，且分量内所有边双向。因而 $`\Omega`$ 上仍有连通的无向图，边不缩成自环。(5) 在这个商空间诱导保持 $`\Omega`$ 的剪切，轴为 $`\bar p`$，定义形式消去 $`T_i`$。
@@ -197,13 +197,13 @@ m^2-c_\xi^2=K_i a_i^2|T_i|^2
 因 $`|c_\xi|\le m`$，开平方得 $`(n_i+1)|T_i|\le 2m-c_\xi`$。乘以 $`1_{Z_i}`$ 并在整个 $`W^*`$ 上平均，得
 
 ```math
-n_i+1\le m\mu_i+\mathbb E_\xi[1_{Z_i}(m-c_\xi)]. \tag{9}
+n_i+1\le m\mu_i+\mathbb E_\xi[1_{Z_i}(m-c_\xi)]. \quad(9)
 ```
 
 这里右侧的期望取遍全部 $`W^*`$。$`c_\xi`$ 是 $`g`$ 在固定 $`\xi`$ 下的均值，故 $`m-c_\xi\ge0`$ 且 $`\mathbb E_\xi c_\xi=c`$。不交性给
 
 ```math
-\sum_i(n_i+1-m\mu_i)\le m-c=b. \tag{10}
+\sum_i(n_i+1-m\mu_i)\le m-c=b. \quad(10)
 ```
 
 最后使用如下初等法空间计数，并在此给出证明。余维统一为 $`h`$ 的两两不交仿射胞元，其法空间之和的维数至多 $`2^h-1`$。若当前有 $`t`$ 个，法空间为 $`B_i`$，仅在 $`B_i\cap\sum_{j\ne i}B_j`$ 上保留每个胞元的方程。任意两胞元若原来不交，其指定的字符在共同法向上必有冲突，否则能同时延拓，故放大后仍不交。密度和至多一，因此至少一个保留的方程空间维数为 $`\lceil\log_2t\rceil`$ 或更大。删除该胞元，法空间总维数至多损失 $`h-\lceil\log_2t\rceil`$。非负损失上界的总和满足
@@ -212,7 +212,7 @@ n_i+1\le m\mu_i+\mathbb E_\xi[1_{Z_i}(m-c_\xi)]. \tag{9}
 \sum_{t=1}^{2^h}(h-\lceil\log_2t\rceil)=\sum_{u=0}^{h-1}2^u=2^h-1.
 ```
 
-每个 $`Z_i`$ 非空，因为 $`T_i`$ 上的字符可延拓到 $`W`$。上面的方差估计给 $`m^2\ge3|T_i|^2`$，故 $`2^{\dim T_i}=|T_i|<m=2^h`$。因此 $`\operatorname{codim} Z_i=\dim T_i\le h-1`$。向公共空间添加独立自由坐标，把每个 $`Z_i`$ 用深度 $`h-\dim T_i`$ 的二叉树细分到余维 $`h`$，每个内部节点使用一个私有新坐标。各新坐标都出现在某个子胞元的法空间中，总维数恰增加 $`\sum_i(m\mu_i-1)`$。因此
+每个 $`Z_i`$ 非空，因为 $`T_i`$ 上的字符可延拓到 $`W`$。上面的方差估计给 $`m^2\ge3|T_i|^2`$，故 $`2^{\dim T_i}=|T_i|<m=2^h`$。因此 $`\mathrm{codim}\,Z_i=\dim T_i\le h-1`$。向公共空间添加独立自由坐标，把每个 $`Z_i`$ 用深度 $`h-\dim T_i`$ 的二叉树细分到余维 $`h`$，每个内部节点使用一个私有新坐标。各新坐标都出现在某个子胞元的法空间中，总维数恰增加 $`\sum_i(m\mu_i-1)`$。因此
 
 ```math
 \dim W'\le m-1-\sum_i(m\mu_i-1).
@@ -259,13 +259,13 @@ Call $`0`$ the centre and put $`S=\{x\ne0:A_x\ne0\}`$.
 **Theorem 1 (integer coefficients).** If $`m=2^h`$, $`h\in\mathbb Z_{\ge0}`$, and $`g`$ takes values in $`\{-m,m\}`$, then
 
 ```math
-\boxed{\quad\dim\langle S\rangle+|A_0|\le 2m-1.\quad} \tag{1}
+\boxed{\quad\dim\langle S\rangle+|A_0|\le 2m-1.\quad} \quad(1)
 ```
 
 **Corollary 2 (signed unit spectra).** Let $`M_h`$ be the maximum affine dimension of the support of a $`0,\pm1`$ array of constant Walsh magnitude $`2^h`$, allowing the ambient dimension to vary. Write $`L=\lim_{h\to\infty}M_h/2^h`$. Then
 
 ```math
-\boxed{\quad M_h=2^{h+1}-2\quad(h\ge0),\qquad L=2.\quad} \tag{2}
+\boxed{\quad M_h=2^{h+1}-2\quad(h\ge0),\qquad L=2.\quad} \quad(2)
 ```
 
 Translate a support point to zero. This multiplies the transform by a character. Now $`|A_0|=1`$ and the linear rank of the noncentral support equals the original affine dimension. Theorem 1 gives the upper bound. For attainment start with one point. Take two signed unit arrays of amplitude $`m`$ and affine dimension $`r`$, each translated to contain zero, in independent spaces $`G_0,G_1`$. Add independent vectors $`u,v`$. Place the first array with equal signs in $`G_0`$ and $`G_0+u`$, and the second with opposite signs in $`v+G_1`$ and $`v+G_1+u`$. According to $`\chi(u)`$ exactly one branch doubles, giving amplitude $`2m`$. The new affine dimension is $`2r+2`$. Iteration attains the upper bound and the limit gives $`L=2`$.
@@ -275,7 +275,7 @@ Translate a support point to zero. This multiplies the transform by a character.
 **Induction for Theorem 1.** Assume $`h\ge1`$. Work in $`G=\langle S\rangle`$ since all its characters extend. Reverse the global sign if necessary so that $`c=A_0\ge0`$, and write $`b=m-c`$. Induct on $`r=\dim G`$. For $`r=0`$ we have $`c=m\le 2m-1`$. If $`r>0`$, define for $`p\in S`$
 
 ```math
-\epsilon_p=\operatorname{sgn} A_p,\qquad \sigma_p=-\epsilon_p.
+\epsilon_p=\mathrm{sgn}\,A_p,\qquad \sigma_p=-\epsilon_p.
 ```
 
 Restrict $`g`$ to $`\chi_\xi(p)=\epsilon_p`$. This is the transform of an integer array on $`G/\langle p\rangle`$, still taking values $`\pm m`$. With representatives from a linear complement the coefficient at a coset is $`A_x+\epsilon_p A_{x+p}`$, and the new centre is $`c+|A_p|`$. Vanishing of a coefficient is independent of the representative. Put
@@ -285,7 +285,7 @@ Restrict $`g`$ to $`\chi_\xi(p)=\epsilon_p`$. This is the transform of an intege
  D_p &= \{\eta\in G^*: \eta(p)=0,\ \forall x\in G,\\
      &\qquad \eta(x)=1\ \Longrightarrow\ A_{x+p}=\sigma_p A_x\},\\
  d_p &= \dim D_p .
-\end{aligned}\tag{3}
+\end{aligned}\quad(3)
 ```
 
 This is precisely the pullback of the annihilator of the surviving labels in the quotient, hence is a subspace. The new rank is $`r-1-d_p`$. If some $`d_p=0`$, induction yields
@@ -297,7 +297,7 @@ r-1+c+|A_p|\le 2m-1 .
 Since $`|A_p|\ge1`$, this proves (1). It remains to consider the case
 
 ```math
-\boxed{\quad d_p\ge1\quad\text{for every }p\in S.\quad} \tag{4}
+\boxed{\quad d_p\ge1\quad\text{for every }p\in S.\quad} \quad(4)
 ```
 
 The reduction allows unequal coefficients. It requires no preservation of the unit condition.
@@ -308,7 +308,7 @@ For $`\eta\in D_p`$ the linear involution
 
 ```math
 U_{p,\eta}x=x+\eta(x)p,\qquad
- A_{U_{p,\eta}x}=\sigma_p^{\eta(x)} A_x \tag{5}
+ A_{U_{p,\eta}x}=\sigma_p^{\eta(x)} A_x \quad(5)
 ```
 
 preserves absolute values and twists the signs by a character. More generally, if an invertible linear map $`U`$ satisfies $`A_{Ux}=\chi_\alpha(x)A_x`$, then
@@ -356,7 +356,7 @@ Each $`\mathcal{M}_i`$ annihilates $`S\setminus C_i`$ by terminality. Every poin
  |A_x|&=a_i\in\mathbb Z_{\ge1},\\
  A_{x+t}&=\rho_i(t) A_x
  \quad (x\in C_i,\ t\in T_i).
-\end{aligned}\tag{6}
+\end{aligned}\quad(6)
 ```
 
 The absolute value is constant by connectivity. Take $`p,p'=p+\delta`$ in one fibre and a mutual neighbour $`q`$ of $`p`$. Since $`D_q`$ annihilates $`\delta`$, the same form that witnesses $`q\to p`$ also witnesses $`q\to p'`$. Both $`q`$ and $`p'`$ lie in $`C_i`$, so a path of mutual edges gives $`d_q=d_{p'}`$. A one-way arrow would strictly decrease $`d`$. Hence $`p'\to q`$ as well. The vertex $`q+p`$ lies in $`C_i`$, being the image of $`q`$ under a shear fixing $`p`$. A form in $`D_{p'}`$ taking value one on $`q`$ annihilates $`p`$. A further shear along $`p'`$ thus gives $`q+\delta\in C_i`$ and
@@ -378,13 +378,13 @@ n_i=\dim(\langle C_i\rangle/T_i),\qquad K_i=|\pi_i(C_i)|.
 We retain $`n_i`$ throughout. No equality with $`\dim \mathcal{M}_i`$ is assumed. By Claim A the images of the $`C_i`$ span $`G/W'`$ and the respective projection kernels contain $`T_i`$. Thus
 
 ```math
-r\le\dim W'+\sum_i n_i. \tag{7}
+r\le\dim W'+\sum_i n_i. \quad(7)
 ```
 
 We prove
 
 ```math
-K_i\ge n_i(n_i+1)/2. \tag{8}
+K_i\ge n_i(n_i+1)/2. \quad(8)
 ```
 
 Let $`\Omega`$ be the image of $`C_i`$ in $`\langle C_i\rangle/T_i`$. By Claim B, $`|\Omega|=K_i`$. Points of one fibre have the same neighbours because every incoming witness takes the same value throughout that fibre and all arrows in the component are mutual. We obtain a connected undirected graph on $`\Omega`$, with no edges collapsed to loops. The maps (5) with axes in $`C_i`$ induce shears preserving $`\Omega`$, since their defining forms annihilate $`T_i`$.
@@ -422,13 +422,13 @@ Since $`n_i\ge2`$, we have $`3n_i(n_i+1)/2\ge(n_i+1)^2`$, giving
 As $`|c_\xi|\le m`$, taking square roots gives $`(n_i+1)|T_i|\le 2m-c_\xi`$. Multiplication by $`1_{Z_i}`$ and averaging over all of $`W^*`$ yield
 
 ```math
-n_i+1\le m\mu_i+\mathbb E_\xi[1_{Z_i}(m-c_\xi)]. \tag{9}
+n_i+1\le m\mu_i+\mathbb E_\xi[1_{Z_i}(m-c_\xi)]. \quad(9)
 ```
 
 Here the expectation on the right runs over all $`W^*`$. As $`c_\xi`$ is the conditional mean of $`g`$, we have $`m-c_\xi\ge0`$ and $`\mathbb E_\xi c_\xi=c`$. Disjointness gives
 
 ```math
-\sum_i(n_i+1-m\mu_i)\le m-c=b. \tag{10}
+\sum_i(n_i+1-m\mu_i)\le m-c=b. \quad(10)
 ```
 
 We finish with a dimension bound for normals. The normal spaces of pairwise disjoint affine cells of common codimension $`h`$ span at most $`2^h-1`$ dimensions. Indeed, with $`t`$ cells remaining and normals $`B_i`$, keep for each cell just the equations on $`B_i\cap \sum_{j\ne i}B_j`$. Any two disjoint cells prescribe incompatible values on a shared normal, since consistent prescriptions would extend simultaneously. Thus the enlarged cells remain disjoint. Their densities sum to at most one, so some retained space has dimension at least $`\lceil\log_2t\rceil`$. Removing that cell costs at most $`h-\lceil\log_2t\rceil`$ dimensions in the original sum of normals. These nonnegative bounds sum to
@@ -437,7 +437,7 @@ We finish with a dimension bound for normals. The normal spaces of pairwise disj
 \sum_{t=1}^{2^h}(h-\lceil\log_2t\rceil)=\sum_{u=0}^{h-1}2^u=2^h-1.
 ```
 
-Each $`Z_i`$ is nonempty because characters of $`T_i`$ extend to $`W`$. The variance bound gives $`m^2\ge3|T_i|^2`$, whence $`2^{\dim T_i}=|T_i|<m=2^h`$. Thus $`\operatorname{codim} Z_i=\dim T_i\le h-1`$. Add free coordinates to the common space and subdivide each $`Z_i`$ with a binary tree of depth $`h-\dim T_i`$, using a fresh private coordinate at every internal node. All resulting cells have codimension $`h`$. Every new coordinate occurs among the normals, increasing their total span by exactly $`\sum_i(m\mu_i-1)`$. Therefore
+Each $`Z_i`$ is nonempty because characters of $`T_i`$ extend to $`W`$. The variance bound gives $`m^2\ge3|T_i|^2`$, whence $`2^{\dim T_i}=|T_i|<m=2^h`$. Thus $`\mathrm{codim}\,Z_i=\dim T_i\le h-1`$. Add free coordinates to the common space and subdivide each $`Z_i`$ with a binary tree of depth $`h-\dim T_i`$, using a fresh private coordinate at every internal node. All resulting cells have codimension $`h`$. Every new coordinate occurs among the normals, increasing their total span by exactly $`\sum_i(m\mu_i-1)`$. Therefore
 
 ```math
 \dim W'\le m-1-\sum_i(m\mu_i-1).
