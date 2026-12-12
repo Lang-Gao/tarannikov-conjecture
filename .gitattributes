@@ -1,0 +1,3 @@
+# Preserve the exact Lean input bytes recorded in verification.txt.
+* text=auto eol=lf
+*.lean -text !eol

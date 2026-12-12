@@ -1,0 +1,19 @@
+# Lean and Lake
+.lake/
+*.olean
+*.ilean
+*.trace
+*.o
+*.a
+*.ltar
+
+# Local runs
+proof-*/
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

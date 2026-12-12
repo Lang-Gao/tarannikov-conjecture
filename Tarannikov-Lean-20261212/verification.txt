@@ -1,0 +1,87 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Tarannikov.Defs: OK
+Tarannikov.Piece: OK
+Tarannikov.Good: OK
+Tarannikov.Basic: OK
+Tarannikov.Packing: OK
+'Tarannikov.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.GraphBase: OK
+Tarannikov.Boolean: OK
+'Tarannikov.boolean_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.support_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.Fold: OK
+'Tarannikov.by_folding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.GraphReach: OK
+Tarannikov.JoinCore: OK
+Tarannikov.Moment: OK
+Tarannikov.GraphFibres: OK
+Tarannikov.Join: OK
+'Tarannikov.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.LocalBound: OK
+Tarannikov.Graph: OK
+'Tarannikov.decomposition_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.TriangleLayers: OK
+Tarannikov.Budget: OK
+Tarannikov.Triangle: OK
+'Tarannikov.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.Upper: OK
+'Tarannikov.integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.affine_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.AllOrders: OK
+'Tarannikov.boolean_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.order_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.RemainderCore: OK
+'Tarannikov.single_cell_remainder_of_attainer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.Remainder: OK
+'Tarannikov.single_cell_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.RemainderGeometry: OK
+'Tarannikov.homogenizedRank_eq_affine_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.AuditStatement: OK
+'Tarannikov.integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.order_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.integerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.signRank_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.amplitude_of_support_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.signRanks_eq_attainableRanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.normalized_boolean_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.support_size_boolean_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov: OK
+Compiler data skipped: 246, identical repeated constants: 4.
+Kernel replay passed, 25 modules and 462 constants.
+Key theorem reports: 15/15
+SHA-256 of the inputs
+e20c82929f8b2e7dfdca4ed54080990260a70204770e2567eedebcc4b1b27731  KernelReplay.lean
+9d10df1c7be175e18adb90357b28ec9b009494e1fe966f556e74dc845e57933c  Tarannikov.lean
+3ef3b0ffb35def800715e0b81cf5e4363b504f08f309997b48183ccd050e902a  Tarannikov/AllOrders.lean
+5ed98bf18b905e0684f3c68391d33985350f2561742cdc9a30f4dc47b6789a47  Tarannikov/AuditStatement.lean
+07b2876ae5c91eef712633fd5a731dc10e469cfd575eedde26ccc64ab92db4c6  Tarannikov/Basic.lean
+9ab1721717cdfc57f8d17c0fb8a49ff8b5d485c99175187926e2c37a8ef86eaf  Tarannikov/Boolean.lean
+1ca3e58b964944644080d932d1da11209e8548cd60b1aaaba0e5349805b24f63  Tarannikov/Budget.lean
+b1423fb9d1cb19ac9d2178c8d56a649c9597c9a28bbb55d78cedaca25440f8d0  Tarannikov/Defs.lean
+c78759b5943e432aa09cab2e1fb71d854a132720542019487e126992c14275ad  Tarannikov/Fold.lean
+738d2d1b38a194e26cbaf4477aa7189b9a217e8b898e4c61c2e0aeae7ada84c5  Tarannikov/Good.lean
+cabfe301da251d4a529f411094cc4aec7dd3ce51cc67501835fed729c9601af3  Tarannikov/Graph.lean
+350647e061444bb57dc9be794b0ff1bae62f77ccad212a77df54c34c35d9b569  Tarannikov/GraphBase.lean
+79196039e73f031abd0b3231f2e0ed297238ee784f12d835a54db0f30cf34a6f  Tarannikov/GraphFibres.lean
+3a867068ce5e6827e90328061f55c87e2ca81aae4ccf795f745860c5ffa527fe  Tarannikov/GraphReach.lean
+ea5bcf65ebba50ab68100ff2385c98885d19f9dd07fa1373a06460626c4b1793  Tarannikov/Join.lean
+bf2a608e408daa75e508699d28186165a28e20c8a4378ccd2e002855a351e7e8  Tarannikov/JoinCore.lean
+4622ab31c455c152af2867b62eaa7587102d50d969bf06ec027ab623d01d7385  Tarannikov/LocalBound.lean
+57601b44e00619b788cfa26e971a27f9fb1201b4a4e3b972a5cdd1083b28194d  Tarannikov/Moment.lean
+5f7ea574163665bb974ff4a738378705d4b6bfacb8c1901ab72785356616db53  Tarannikov/Packing.lean
+b17aa47c0c71c165d9724619596f910ab7cffc24ddd3d5b500efe45406ce74c3  Tarannikov/Piece.lean
+32520856030ec824f2a67d5a3c9312677dc15083e782f7c821fdd8350b7ac81f  Tarannikov/Remainder.lean
+21f1305ebebb5a7c153e1bd6e4fddd75664666419ddf64b2cb1bd6268305fc94  Tarannikov/RemainderCore.lean
+f6fd5a071814258eafc3645d8c3e22f5a199b94742b7fd71e00f1f453d9fdae0  Tarannikov/RemainderGeometry.lean
+35f338f36af9840d57eac68cf85ababc78ba75f49cc596e9c1882c486a415e2b  Tarannikov/Triangle.lean
+07a70ac643f70e408dd14420707b2ab6d912b926dafd40d64d22fe4b3639752a  Tarannikov/TriangleLayers.lean
+2d6a5e0e9790d409d226fc101581d3a790ead75143466b97f69e907af18bbf8b  Tarannikov/Upper.lean
+ea0677d34ca03ee292a7ec5aa743165d66a7c08b997b32d0652e4bae04af0d00  lakefile.toml
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+23cb6de20270e3deceb3f6461547df1f798e731d6b7c8eb536f7e3cabc9400fc  verify.py
