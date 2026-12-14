@@ -39,8 +39,7 @@
 在 $`\chi_\xi(p)=\epsilon_p`$ 上限制 $`g`$。这是 $`G/\langle p\rangle`$ 上一个整数数组的变换，仍取 $`\pm m`$。选定一条线性补空间后，每个桶的系数为 $`A_x+\epsilon_p A_{x+p}`$，中心为 $`c+|A_p|`$。交换桶代表不改变该系数是否为零。设
 
 ```math
- D_p=\{\eta\in G^*: \eta(p)=0,\
-      A_{x+p}=\sigma_p A_x\ \text{对所有满足 }\eta(x)=1\text{ 的 }x\},
+ D_p=\{\eta\in G^*: \eta(p)=0,\, A_{x+p}=\sigma_p A_x\ \text{对所有满足 }\eta(x)=1\text{ 的 }x\},
  \qquad d_p=\dim D_p. \quad(3)
 ```
 
@@ -235,8 +234,7 @@ Translate a support point to zero. This multiplies the transform by a character.
 Restrict $`g`$ to $`\chi_\xi(p)=\epsilon_p`$. This is the transform of an integer array on $`G/\langle p\rangle`$, still taking values $`\pm m`$. With representatives from a linear complement the coefficient at a coset is $`A_x+\epsilon_p A_{x+p}`$, and the new centre is $`c+|A_p|`$. Vanishing of a coefficient is independent of the representative. Put
 
 ```math
- D_p=\{\eta\in G^*:\eta(p)=0,\
-       A_{x+p}=\sigma_p A_x\ \text{whenever }\eta(x)=1\},
+ D_p=\{\eta\in G^*:\eta(p)=0,\, A_{x+p}=\sigma_p A_x\ \text{whenever }\eta(x)=1\},
  \qquad d_p=\dim D_p. \quad(3)
 ```
 

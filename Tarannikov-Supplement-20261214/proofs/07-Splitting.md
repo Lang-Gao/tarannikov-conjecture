@@ -127,7 +127,7 @@ $`H/2`$ 为一张带号 $`s/2`$ 点仿射平面，$`\mathcal Z`$ 为相应的仿
 
 ```math
  \langle F_i,P\rangle\ge 2s-2e_i,\qquad
- \|(F_i-P)/2\|_2^2\le 2e_i<s/2 .
+ \|(F_i-P)/2\|_2^2\le 2e_i\lt s/2 .
 ```
 
 整数行 $`(F_i-P)/2`$ 的变换为 $`s/2`$ 的倍数，所以必须为零。这与 $`\mathcal Z`$ 上 $`|\widehat F_i|=s`$ 矛盾。无外峰后由 (5) 和 Parseval 得 $`e_i=0`$。这个检验也适用于下面把三个标签位全部固定的情形，只需在 $`\mathcal Z`$ 上模为 $`s`$，外部为 $`0,\pm2s`$ 且 $`\mathcal Z`$ 的密度为 $`2/s`$。
@@ -347,7 +347,7 @@ Here $`H/2`$ is a signed affine flat of $`s/2`$ points and $`\mathcal Z`$ the as
 
 ```math
  \langle F_i,P\rangle\ge 2s-2e_i,\qquad
- \|(F_i-P)/2\|_2^2\le 2e_i<s/2 .
+ \|(F_i-P)/2\|_2^2\le 2e_i\lt s/2 .
 ```
 
 The integer row $`(F_i-P)/2`$ has transform a multiple of $`s/2`$, so it must vanish. This contradicts $`|\widehat F_i|=s`$ on $`\mathcal Z`$. Without outside peaks, (5) and Parseval give $`e_i=0`$. This test also applies below when all three label bits are fixed. It uses magnitude $`s`$ on $`\mathcal Z`$, values $`0,\pm2s`$ off it and density $`2/s`$ for $`\mathcal Z`$.

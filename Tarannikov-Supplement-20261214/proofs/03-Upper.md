@@ -9,7 +9,7 @@
 **定理。** 采用[主证明](01-Foundation.md)的整数阵列、幅值 $`m=2^h`$、线性秩 $`r`$ 和中心 $`c=|A_0|`$。对每个整数 $`1\le j\le h+1`$，
 
 ```math
- r<j(m-c)+2^{h+1-j}. \quad(1)
+ r\lt j(m-c)+2^{h+1-j}. \quad(1)
 ```
 
 取整数上界的最小值得[固定中心公式](02-Profile.md)。这里给一条不调用三类终止分量分类或等号分类的证明。只需要主证明中的折叠、剪切图、纤维与不交胞元计数。关键是斜率至少二时允许一次损失两维。
@@ -64,7 +64,7 @@ $`j=1`$ 就是主定理。取 $`j\ge2`$，整体调号使 $`A_0=c`$，压缩至�
 **Theorem.** Use the integer array, amplitude $`m=2^h`$, linear rank $`r`$ and centre $`c=|A_0|`$ of the [main proof](01-Foundation.md). For every integer $`1\le j\le h+1`$,
 
 ```math
- r<j(m-c)+2^{h+1-j}. \quad(1)
+ r\lt j(m-c)+2^{h+1-j}. \quad(1)
 ```
 
 Minimizing the integer bounds yields the [fixed-centre formula](02-Profile.md). The proof here uses neither the three-type terminal classification nor the classification of equality. It needs the folds, shear graph, fibres and disjoint cell count of the main argument. For slope at least two we can afford to lose two dimensions in one step.

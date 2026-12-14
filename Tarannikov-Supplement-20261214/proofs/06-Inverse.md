@@ -27,11 +27,7 @@
 **定理。** $`B`$ 的非中心系数全为 $`0,\pm1`$，且可完整整拆为 $`m`$ 个余维 $`h`$ 的仿射频率胞元。每一胞元上变换符号都是仿射字符。具体地，$`C`$ 只有以下两型。用 $`\xi\in W^*`$ 固定内频率，再在各私有标签上列出 Walsh 系数，即先对物理 $`W`$ 部分求变换。
 
 * **无混合型。** 存在同法空间 $`T_i`$ 的新分割 $`Z_i'`$。在每个 $`Z_i'`$ 上仅有 $`0,u_i,v_i,w_i`$ 四项，系数各为 $`\pm s`$，四符号积为负，且每项符号在该胞元恒定。恰一个胞元的零标签为 $`-s`$。
-* **两支交错型。** 仍有同法空间的新分割。恰有一对 $`i,j`$ 满足交错关系，必有 $`T_i=T_j`$。其余胞元如上且零标签为 $`+s`$。适当命名私有标签后，$`Z_i'`$ 上的四项为
-  ```math
-  v_i,\ w_i,\ u_j,\ u_i+u_j .
-  ```
-  $`Z_j'`$ 上交换 $`i,j`$。每个胞元的四项仍各为固定的 $`\pm s`$ 且符号积为负。这两处零标签均消失。
+* **两支交错型。** 仍有同法空间的新分割。恰有一对 $`i,j`$ 满足交错关系，必有 $`T_i=T_j`$。其余胞元如上且零标签为 $`+s`$。适当命名私有标签后，$`Z_i'`$ 上的四项为 $`v_i,\ w_i,\ u_j,\ u_i+u_j`$。$`Z_j'`$ 上交换 $`i,j`$。每个胞元的四项仍各为固定的 $`\pm s`$ 且符号积为负。这两处零标签均消失。
 
 反向，任取满足说明的分割和符号即得同余的正确 $`C`$。在两型中，每个分量都保留一条穿过两条私有标签的带号 $`m`$ 点截面，交错对以外的分量保留全部三条。这里的完整整拆允许整数数组在物理空间累加，不要求物理平面支撑互不相交。
 
@@ -145,11 +141,7 @@ Put $`B(x)=(A_x+C_x)/2,\ B(x+p)=(A_x-C_x)/2`$ on the two layers of $`G+\langle p
 **Theorem.** Every off-centre coefficient of $`B`$ lies in $`0,\pm1`$, and $`B`$ splits completely into $`m`$ codimension-$`h`$ affine frequency cells with affine character signs on each. Specifically, $`C`$ has one of two forms. Fix $`\xi\in W^*`$, then list the Walsh coefficients in private labels, obtained by first transforming the physical $`W`$ coordinates.
 
 * **Unmixed.** There is a new partition $`Z_i'`$ with the same normal spaces $`T_i`$. On $`Z_i'`$ the only terms are $`0,u_i,v_i,w_i`$, each with a fixed coefficient $`\pm s`$ and with negative product of signs. Exactly one cell has zero-label value $`-s`$.
-* **Two crossing branches.** Again the partition uses the same normals. There is one crossing pair $`i,j`$, necessarily with $`T_i=T_j`$. Other cells are as above, with zero-label value $`+s`$. After naming the private labels suitably, the four terms on $`Z_i'`$ are
-  ```math
-  v_i,\ w_i,\ u_j,\ u_i+u_j .
-  ```
-  Exchange $`i,j`$ on $`Z_j'`$. Each cell again has four fixed coefficients $`\pm s`$ of negative sign product. There is no zero label on these two cells.
+* **Two crossing branches.** Again the partition uses the same normals. There is one crossing pair $`i,j`$, necessarily with $`T_i=T_j`$. Other cells are as above, with zero-label value $`+s`$. After naming the private labels suitably, the four terms on $`Z_i'`$ are $`v_i,\ w_i,\ u_j,\ u_i+u_j`$. Exchange $`i,j`$ on $`Z_j'`$. Each cell again has four fixed coefficients $`\pm s`$ of negative sign product. There is no zero label on these two cells.
 
 Conversely, any indicated partition and signs give a valid congruent $`C`$. In both types every branch retains a signed $`m`$-point cut through two private labels. Outside the crossing pair all three cuts survive. Complete integral splitting here permits physical addition of overlapping flat arrays.
 

@@ -44,8 +44,7 @@ N(x,y)=\#\{(a,b)\in S^2:a+b=x+y\}.
 ```math
 d_{\mathrm{root}}(x,y)=
 \begin{cases}
-4&\text{不同支},\\
-2^k d_{\mathrm{child}}(r,s)&\text{同支}.
+4&\text{不同支},\\ 2^k d_{\mathrm{child}}(r,s)&\text{同支}.
 \end{cases}
 ```
 
@@ -103,8 +102,7 @@ For sites in different root branches the independent child labels force another 
 ```math
 d_{\mathrm{root}}(x,y)=
 \begin{cases}
-4&\text{in distinct branches},\\
-2^k d_{\mathrm{child}}(r,s)&\text{in one branch}.
+4&\text{in distinct branches},\\ 2^k d_{\mathrm{child}}(r,s)&\text{in one branch}.
 \end{cases}
 ```
 
