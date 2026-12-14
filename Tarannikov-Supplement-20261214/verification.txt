@@ -1,0 +1,212 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Tarannikov.Defs: OK
+Tarannikov.Piece: OK
+Tarannikov.Good: OK
+Tarannikov.Basic: OK
+Tarannikov.Packing: OK
+'Tarannikov.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.GraphBase: OK
+Tarannikov.Boolean: OK
+'Tarannikov.boolean_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.support_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.CentreCapacity: OK
+Tarannikov.CentrePacking: OK
+Tarannikov.CentreFold: OK
+Tarannikov.CentreJoin: OK
+Tarannikov.GraphReach: OK
+Tarannikov.Fold: OK
+'Tarannikov.by_folding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.CentreAttain: OK
+'Tarannikov.Centre.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.GraphFibres: OK
+Tarannikov.Moment: OK
+Tarannikov.JoinCore: OK
+Tarannikov.Graph: OK
+'Tarannikov.decomposition_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.LocalBound: OK
+Tarannikov.Join: OK
+'Tarannikov.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.CentreTwins: OK
+Tarannikov.ShapeCount: OK
+'Tarannikov.Branch.number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.first_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.Budget: OK
+Tarannikov.CentreSigns: OK
+Tarannikov.TriangleLayers: OK
+Tarannikov.CentreCells: OK
+Tarannikov.Triangle: OK
+'Tarannikov.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.Upper: OK
+'Tarannikov.integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.affine_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.CentreBudget: OK
+'Tarannikov.Centre.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.AllOrders: OK
+'Tarannikov.boolean_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.order_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.RemainderCore: OK
+'Tarannikov.single_cell_remainder_of_attainer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.CentreSharp: OK
+'Tarannikov.Centre.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.sharp_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.sharp_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.Remainder: OK
+'Tarannikov.single_cell_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.AuditStatement: OK
+'Tarannikov.integer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.order_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.integerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.signRank_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.amplitude_of_support_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.signRanks_eq_attainableRanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.normalized_boolean_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.StatementAudit.support_size_boolean_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.CentreGrid: OK
+'Tarannikov.Centre.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.sharp_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.PeakProfile: OK
+'Tarannikov.Centre.booleanPeaks_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.sharp_boolean_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.peak_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.RemainderGeometry: OK
+'Tarannikov.homogenizedRank_eq_affine_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.CentreExact: OK
+'Tarannikov.Centre.cap_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.exact_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.complement_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.sharp_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.CentreCheck: OK
+'Tarannikov.Centre.two_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.nonedge_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.signed_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.Pulse.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.Pulse.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.variable_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.deep_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.cap_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.cap_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.Join.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.Join.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.centre_thirty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.peak_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Centre.sparse_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.Portrait: OK
+'Tarannikov.Portrait.extremal_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Portrait.extremal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.PortraitRealize: OK
+'Tarannikov.Portrait.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Portrait.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Portrait.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.PortraitEquiv: OK
+'Tarannikov.Portrait.mapsTo_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Portrait.orbit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.BranchCore: OK
+'Tarannikov.Branch.extend_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.extend_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.extend_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.PointPairs: OK
+Tarannikov.BranchSelectors: OK
+'Tarannikov.Branch.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.quartet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.TreeRealize: OK
+'Tarannikov.Branch.children_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.compile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.tree_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.LocalPairs: OK
+'Tarannikov.Branch.binary_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.quartet_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.BranchPairs: OK
+Tarannikov.BranchScore: OK
+'Tarannikov.Branch.score_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.root_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.RecoverRoot: OK
+'Tarannikov.Branch.arity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.RecoverTree: OK
+'Tarannikov.Branch.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.tree_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.Unlabelled: OK
+'Tarannikov.Portrait.unlabelled_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Portrait.two_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.generated_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.ClassCount: OK
+'Tarannikov.Branch.encode_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.treeClass_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.class_count_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.count_if_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Branch.at_least_155' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov.PairColour: OK
+'Tarannikov.Portrait.affine_from_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Portrait.colour_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Portrait.four_point_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tarannikov.Portrait.pair_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tarannikov: OK
+Compiler data skipped: 528, identical repeated constants: 8.
+Kernel replay passed, 55 modules and 982 constants.
+Key theorem reports: 80/80
+SHA-256 of the inputs
+e20c82929f8b2e7dfdca4ed54080990260a70204770e2567eedebcc4b1b27731  KernelReplay.lean
+439d27683be1ae594a42e074afa91e30cda778e0f77a97a09019af998c967cc7  Tarannikov.lean
+3ef3b0ffb35def800715e0b81cf5e4363b504f08f309997b48183ccd050e902a  Tarannikov/AllOrders.lean
+5ed98bf18b905e0684f3c68391d33985350f2561742cdc9a30f4dc47b6789a47  Tarannikov/AuditStatement.lean
+07b2876ae5c91eef712633fd5a731dc10e469cfd575eedde26ccc64ab92db4c6  Tarannikov/Basic.lean
+9ab1721717cdfc57f8d17c0fb8a49ff8b5d485c99175187926e2c37a8ef86eaf  Tarannikov/Boolean.lean
+9ac8405593edcaf00c9801a7087564d16e131535fdf16e3d6a459aa7f381487e  Tarannikov/BranchCore.lean
+45f7a1c057b0312e7be096ef9bb8926e7b0e6b595ac64705351ade9a4fbcecd5  Tarannikov/BranchPairs.lean
+169e1007cd8e42880526ffc4c57ea882305ecc7bd2c01a80c9eb898833e07c35  Tarannikov/BranchScore.lean
+8dfd7ca0ffb90346db65aaf94469fe817c2171407af33d1988285b91e8899992  Tarannikov/BranchSelectors.lean
+1ca3e58b964944644080d932d1da11209e8548cd60b1aaaba0e5349805b24f63  Tarannikov/Budget.lean
+8deda49c321d30f15eed5cbf17f1c37c734b0b43a0be3cfb3f8d4eb289bb0246  Tarannikov/CentreAttain.lean
+7ef5f14dbd958a22f3402792399221dda0cb73d74f88346ee4540337cf8b8b92  Tarannikov/CentreBudget.lean
+bedd1ee77722bdb29446daeb3926724ddf3254905cb7f4442c57aea36e244e96  Tarannikov/CentreCapacity.lean
+abdfa59e93c6ca2bdd056d78efc3d604fdb362997f0a391504386aa1a0d79cb8  Tarannikov/CentreCells.lean
+3ab16ef32495702e5bf57fc67b6dd8ad9e7b90f4585c5e83418d2e70608c7a9e  Tarannikov/CentreCheck.lean
+cfc86fb1f96cff57ab6524fd7e5185cc33aa2d376e55be128bed3243d3fe1d74  Tarannikov/CentreExact.lean
+914b58445481f2fd0385c52353ef4657d621c331340dbbd406717b41f1929580  Tarannikov/CentreFold.lean
+f48305bf1c3ed0600b27457e6796a9498c53fe1e8d382735313a4dcf4e2f39c8  Tarannikov/CentreGrid.lean
+396deac19ffc9b7b6dd374952a38ca31a5380ccdfc5acdf24f3be6de72a69ac0  Tarannikov/CentreJoin.lean
+69d4b57170a73b3e2e097dac1e5af4df157e9788d90fd16295c0b5eb05c4d44a  Tarannikov/CentrePacking.lean
+85c529a508142df26fe4ff6640394ea715c5d85c8d7255c3850aae28920416fa  Tarannikov/CentreSharp.lean
+4a84c8daaca22f115f099b3357ba18b78de743a1d04f0f85dd0ce9aaaf419fba  Tarannikov/CentreSigns.lean
+ef1473235891370933138c4b3901000ebd5e35f7a98e24e3a9aec1c2e5eac89f  Tarannikov/CentreTwins.lean
+c6024ad7b766827dc9cadccf5e78116d33d5d0c36a6cf72df2087a76a9064901  Tarannikov/ClassCount.lean
+b1423fb9d1cb19ac9d2178c8d56a649c9597c9a28bbb55d78cedaca25440f8d0  Tarannikov/Defs.lean
+c78759b5943e432aa09cab2e1fb71d854a132720542019487e126992c14275ad  Tarannikov/Fold.lean
+738d2d1b38a194e26cbaf4477aa7189b9a217e8b898e4c61c2e0aeae7ada84c5  Tarannikov/Good.lean
+cabfe301da251d4a529f411094cc4aec7dd3ce51cc67501835fed729c9601af3  Tarannikov/Graph.lean
+350647e061444bb57dc9be794b0ff1bae62f77ccad212a77df54c34c35d9b569  Tarannikov/GraphBase.lean
+79196039e73f031abd0b3231f2e0ed297238ee784f12d835a54db0f30cf34a6f  Tarannikov/GraphFibres.lean
+3a867068ce5e6827e90328061f55c87e2ca81aae4ccf795f745860c5ffa527fe  Tarannikov/GraphReach.lean
+ea5bcf65ebba50ab68100ff2385c98885d19f9dd07fa1373a06460626c4b1793  Tarannikov/Join.lean
+bf2a608e408daa75e508699d28186165a28e20c8a4378ccd2e002855a351e7e8  Tarannikov/JoinCore.lean
+4622ab31c455c152af2867b62eaa7587102d50d969bf06ec027ab623d01d7385  Tarannikov/LocalBound.lean
+69be4fd7fec4b5a638b75102c7e66317ae5ea0441bdef9448083c034d50d25b8  Tarannikov/LocalPairs.lean
+57601b44e00619b788cfa26e971a27f9fb1201b4a4e3b972a5cdd1083b28194d  Tarannikov/Moment.lean
+5f7ea574163665bb974ff4a738378705d4b6bfacb8c1901ab72785356616db53  Tarannikov/Packing.lean
+c4f507e6267479cadbeb1247bc717968b8424b3db9b9a4efe09a2180523b9eb4  Tarannikov/PairColour.lean
+89bf8e082c2ce7ac430ab41308b4e677ed10d5e12b6c93680c28c82e87dfa62a  Tarannikov/PeakProfile.lean
+b17aa47c0c71c165d9724619596f910ab7cffc24ddd3d5b500efe45406ce74c3  Tarannikov/Piece.lean
+772a7617c41641760f826f41cfad8aaea2088fc4d674c7f3c98f9f7f1dccb5e1  Tarannikov/PointPairs.lean
+b6329554ee36198f90f717964e5120cbef4451fe2e3ddb6505e38b8993d3d181  Tarannikov/Portrait.lean
+2ff43b40e75063f69b6089deb487428b81f0024a0ef1327c6a94e4872f968af3  Tarannikov/PortraitEquiv.lean
+f532b54dc2bdad78f0c2ebbace8524437ff9e2fc162788f6ae86ae64d8a3e8f4  Tarannikov/PortraitRealize.lean
+e43a1ce14897b89e4fc5716b24240567018aabb56aa42a660a6191e9ad2c3543  Tarannikov/RecoverRoot.lean
+1531cab72886b569fa55643eb9cfc24ed599dc3ed5a6d6ee35e98c45b008dbe7  Tarannikov/RecoverTree.lean
+32520856030ec824f2a67d5a3c9312677dc15083e782f7c821fdd8350b7ac81f  Tarannikov/Remainder.lean
+21f1305ebebb5a7c153e1bd6e4fddd75664666419ddf64b2cb1bd6268305fc94  Tarannikov/RemainderCore.lean
+f6fd5a071814258eafc3645d8c3e22f5a199b94742b7fd71e00f1f453d9fdae0  Tarannikov/RemainderGeometry.lean
+40a06fea21661a6fcadc3fda2ea661fd7f2865eaa0a9387562a51ad7800af74c  Tarannikov/ShapeCount.lean
+996f4130afa8c2eb5579c8511dbc5825305582c041862b1a9dd871da4844d7ef  Tarannikov/TreeRealize.lean
+35f338f36af9840d57eac68cf85ababc78ba75f49cc596e9c1882c486a415e2b  Tarannikov/Triangle.lean
+07a70ac643f70e408dd14420707b2ab6d912b926dafd40d64d22fe4b3639752a  Tarannikov/TriangleLayers.lean
+dc742282cc88f175d3c54325b2dea492692fc68ddc210679b3318d972b9609a5  Tarannikov/Unlabelled.lean
+2d6a5e0e9790d409d226fc101581d3a790ead75143466b97f69e907af18bbf8b  Tarannikov/Upper.lean
+ea0677d34ca03ee292a7ec5aa743165d66a7c08b997b32d0652e4bae04af0d00  lakefile.toml
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+a7e93c265fb93093ce10c2e6a7853c12e1a9e97c720543c91f35c18d7526152c  verify.py

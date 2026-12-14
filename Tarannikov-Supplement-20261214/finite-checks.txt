@@ -1,0 +1,66 @@
+
+### checks/verify_sharp_centre.py
+h=0, all 2 centre values, direct Walsh transforms=2
+h=1, all 3 centre values, direct Walsh transforms=3
+h=2, all 5 centre values, direct Walsh transforms=5
+h=3, all 9 centre values, direct Walsh transforms=9
+h=4, all 17 centre values, direct Walsh transforms=5
+h=5, all 33 centre values, direct Walsh transforms=4
+h=6, all 65 centre values, direct Walsh transforms=3
+terminal parameter samples=1600
+Boolean signs n=0, integral scalings and equality cases by h: [(0, 2, 2), (1, 2, 2), (2, 2, 2), (3, 2, 2)]
+Boolean signs n=1, integral scalings and equality cases by h: [(0, 4, 4), (1, 4, 2), (2, 4, 2), (3, 4, 2)]
+Boolean signs n=2, integral scalings and equality cases by h: [(0, 8, 8), (1, 16, 10), (2, 16, 2), (3, 16, 2)]
+Boolean signs n=3, integral scalings and equality cases by h: [(0, 16, 16), (1, 128, 114), (2, 256, 18), (3, 256, 2)]
+Boolean signs n=4, integral scalings and equality cases by h: [(0, 32, 32), (1, 1152, 1122), (2, 32768, 242), (3, 65536, 34)]
+
+### checks/check_maximal_trees.py
+Local matchings {1: 7, 2: 42, 4: 56}. Affine group 1344, orbit 56, child permutations 24.
+k=1: 1 trees, 1 multiplicity lists.
+k=2: 2 trees, 2 multiplicity lists.
+k=3: 4 trees, 4 multiplicity lists.
+k=4: 15 trees, 14 multiplicity lists.
+k=5: 155 trees, 80 multiplicity lists.
+
+### checks/check_first_inverse.py
+s=2: 136 exact first inverse folds; all split into 4 signed 4-flats.
+s=4: 204 exact first inverse folds; all split into 8 signed 8-flats.
+s=8: 204 exact first inverse folds; all split into 16 signed 16-flats.
+s=16: 36 exact first inverse folds; all split into 32 signed 32-flats.
+
+### checks/check_second_inverse_sections.py
+(mixed, target P succeeds, some fixed-e clean cut, some A d0 clean cut)
+(False, True, True, True) 1152 example: (0, 0, [2], 48)
+(True, True, True, True) 18432 example: (0, 0, [0], 48)
+
+### checks/check_terminal_simultaneous_split.py
+s=4 binary terminal: 84 centre cells, 4900 disjoint families completed.
+m=4: a mass-minimal cut can hit a centre plane; none of its axes is free.
+
+### checks/check_classification_referee.py
+four points, full enumeration: {(0, 0, 0, 4): 8, (2, 2, 2, 2): 8}
+eight points, sparse catalogue: {'monomial': 10, 'affine quartet': 8}
+quartet obstruction carrier: all 16 affine phases checked
+terminal positive completion: 16 sign choices, 1120 disjoint families
+minimum ordinary cut: mass 4, rank 6 before folding, rank 4 after folding
+
+### checks/check_heavy_equality_lifts.py
+m=8 explicit selectors p=2048, q=4096, rank 13, 58 coefficients.
+Occupied coefficient counts: [(-1, 26), (1, 30), (2, 2)]
+m=8: one-bucket creation at c=2, folded centre 3, rank 13.
+m=16: one-bucket creation at c=2, folded centre 3, rank 29.
+m=32: one-bucket creation at c=2, folded centre 3, rank 61.
+m=8: shifted noncentral value 2, aligned noncentral value 1.
+m=16: shifted noncentral value 4, aligned noncentral value 3.
+m=32: shifted noncentral value 8, aligned noncentral value 7.
+
+### check_models.py
+h=0  sites=1  affine_rank=0  recovered=1
+h=1  sites=4  affine_rank=2  recovered=1
+h=2  sites=16  affine_rank=6  recovered=2
+h=3  sites=64  affine_rank=14  recovered=4
+h=4  sites=256  affine_rank=30  recovered=15
+h=5  sites=1024  affine_rank=62  recovered=155
+PASS  178 representatives, 3 negative controls
+
+All finite checks passed.

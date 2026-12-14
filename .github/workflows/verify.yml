@@ -43,3 +43,40 @@ jobs:
         run: |
           python3 -B verify.py --work "$RUNNER_TEMP/replay" --jobs 2
           cat "$RUNNER_TEMP"/replay/proof-*/verification.txt
+
+      - name: Check the supplement files and the recorded inputs
+        working-directory: Tarannikov-Supplement-20261214
+        shell: bash
+        run: |
+          sha256sum --check --quiet SHA256SUMS
+          sha256sum --check --quiet <(grep -E '^[a-f0-9]{64}  ' verification.txt)
+
+      - name: Verify the sharp ranks, characterizations and tree bounds in Lean
+        working-directory: Tarannikov-Supplement-20261214
+        shell: bash
+        run: |
+          python3 -B verify.py \
+            --mathlib ../Tarannikov-Lean-20261212/.lake/packages/mathlib \
+            --work "$RUNNER_TEMP/supplement" --jobs 2
+          cat "$RUNNER_TEMP"/supplement/proof-*/verification.txt
+
+      - name: Compare the Linux and Windows proof records
+        shell: bash
+        run: |
+          python3 -B - <<'PY'
+          from collections import Counter
+          from pathlib import Path
+          import os
+
+          for project, run in [
+              ("Tarannikov-Lean-20261212", "replay"),
+              ("Tarannikov-Supplement-20261214", "supplement"),
+          ]:
+              expected = Path(project, "verification.txt").read_text(encoding="utf-8").splitlines()
+              log, = Path(os.environ["RUNNER_TEMP"], run).glob("proof-*/verification.txt")
+              actual = log.read_text(encoding="utf-8").splitlines()
+              # The first line is platform-specific. Parallel jobs may finish in any order.
+              if Counter(expected[1:]) != Counter(actual[1:]):
+                  raise SystemExit(f"Verification record mismatch for {project}")
+              print(f"{project} source hashes, axiom reports and kernel replay match")
+          PY
